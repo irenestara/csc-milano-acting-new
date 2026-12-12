@@ -1,0 +1,168 @@
+* { 
+    box-sizing: border-box; 
+}
+body { 
+    margin: 0; 
+    background-color: #D7DFDB; 
+    color: #173238; 
+    font-family: Georgia, serif;
+    font-size: 17px; 
+}
+
+header { 
+    background-color: #173238; 
+    color: #D7DFDB; 
+    padding: 18px 5%; 
+}
+
+header p { 
+    margin: 4px; 
+}
+
+.marchio { 
+    font-size: 26px; 
+    font-weight: bold; 
+}
+
+nav { 
+    padding: 12px 5%; 
+    background-color: #91B4B0; 
+    text-align: center; 
+}
+
+nav button, .pulsante, #cookie button { 
+    font-family: Georgia, serif;
+    font-size: 15px; 
+    background-color: #173238; 
+    color: #D7DFDB; 
+    padding: 8px; 
+    border: 1px solid #173238; 
+    margin: 3px; 
+}
+
+nav button { 
+    background-color: #91B4B0; 
+    color: #173238; 
+    border: 1px solid #91B4B0; 
+}
+
+.contenuto { 
+
+    background-color: #D7DFDB; 
+    padding: 24px 5%; 
+    display: none; 
+}
+
+#home { 
+    display: block; 
+}
+
+h1 { 
+    font-size: 36px; 
+    margin: 12px 0 20px; 
+}
+
+h2 { 
+    font-size: 22px; 
+}
+
+img { 
+    max-width: 100%; 
+    height: auto; 
+}
+
+.foto { 
+    background-color: #173238; 
+}
+
+.foto img { 
+    display: block; 
+    width: 100%; 
+}
+
+.testo { 
+    padding: 24px; 
+}
+
+.etichetta { 
+    font-size: 13px; 
+    font-weight: bold; 
+}
+
+.sottotitolo { 
+    font-size: 24px; 
+}
+
+.pulsante { 
+    padding: 12px 18px; 
+}
+
+.scheda, .meta { 
+    padding: 16px; 
+    border: 1px solid #91B4B0; 
+    margin: 8px; 
+}
+
+#didattica img { 
+    display: block; 
+    width: 100%; 
+}
+
+footer { 
+    background-color: #173238; 
+    color: #D7DFDB; 
+    padding: 18px 5%; 
+}
+
+footer p { 
+    font-size: 13px; 
+    margin: 0; 
+}
+
+@media (min-width: 750px) {
+    .due-colonne { display: flex; }
+    .foto { width: 52%; }
+    .testo { width: 48%; padding: 32px; }
+    #home { padding: 20px 2%; }
+    #home .foto { width: 65%; }
+    #home .testo { width: 35%; padding: 24px; }
+    #home .testo h1 { font-size: 44px; }
+    .testo h1 { font-size: 52px; }
+    .schede { display: flex; }
+    .scheda { width: 33.33%; }
+    .meta { width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;} 
+}
+    
+
+#home .foto { background-color: #D7DFDB; padding: 0; }
+
+
+
+a { color: #173238; }
+
+#didattica .scheda { border: 0; padding: 8px; }
+#didattica .scheda h2 { margin: 0 0 16px; }
+#didattica .scheda p { margin: 6px 0; }
+
+
+#cookie { background-color: #D7DFDB; }
+
+.social img { width: 20px; height: auto; margin-right: 8px;  }
+
+#onset img { display: block; width: 100%; }
+
+.didascalia { text-align: center; font-weight: bold; }
+#onset .carousel { max-width: 760px; margin: 0 auto; }
+
+@media (min-width: 750px) {
+    #didattica .scheda { width: 50%; }
+    #didattica .due-colonne { align-items: center; }
+    #didattica .foto { width: 40%; }
+    #didattica .testo { width: 60%; }
+}
+#didattica .testo .pulsante { width: 100%; margin: 0; }
+
+#didattica .due-colonne { margin: 36px 0 0; }
