@@ -1,3 +1,4 @@
+
 * { 
     box-sizing: border-box; 
 }
@@ -166,3 +167,29 @@ a { color: #173238; }
 #didattica .testo .pulsante { width: 100%; margin: 0; }
 
 #didattica .due-colonne { margin: 36px 0 0; }
+
+.video-lab video {
+    width: 100%;
+    height: auto;
+}
+
+.video-lab h2 {
+    text-align: center;
+}
+
+@media (min-width: 750px) {
+    .contatti-video {
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .contatti-video .scheda {
+        width: 50%;
+        margin: 0;
+    }
+
+    .video-lab {
+        width: 50%;
+        padding-left: 12px;
+    }
+}
