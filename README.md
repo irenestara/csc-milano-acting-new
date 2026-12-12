@@ -1,2 +1,2 @@
-# csc-milano-actinglab-new
+# csc-milano-acting-new
 repo for my final project
