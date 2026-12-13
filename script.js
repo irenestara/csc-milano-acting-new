@@ -1,11 +1,23 @@
 
 // Strings and Iterations + A/B Testing: show one section at a time.
 let sezioni = ['home', 'corso', 'didattica', 'onset', 'docenti', 'iscrizioni', 'contatti'];
+
 function mostra(id) {
+    document.getElementById("video-home").pause();
+    document.getElementById("video-contatti").pause();
+
     for (let i = 0; i < sezioni.length; i++) {
         document.getElementById(sezioni[i]).style.display = 'none';
     }
+
     document.getElementById(id).style.display = 'block';
+
+    if (id == "contatti") {
+        document.getElementById("video-contatti").play();
+    }
+    if (id == "home") {
+        document.getElementById("video-home").play();
+    }
 }
 
 // Cookies: setCookie and getCookie from the laboratory script.js.
