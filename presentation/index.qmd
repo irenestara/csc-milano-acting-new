@@ -164,7 +164,9 @@ img {
 
 [Course materials – Learn Web](https://github.com/ale66/learn-web)
 
- 
+## {.center}
+
+*Thank you for your attention and see you on the big screen!*
 
 
 
