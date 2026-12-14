@@ -387,50 +387,49 @@
 
 <h2>Application form</h2>
 
-<form>
+<form onsubmit="inviaCandidatura(); return false;">
     <div class="mb-3">
         <label for="firstname" class="form-label">First name</label>
-        <input type="text" class="form-control" id="firstname">
+        <input type="text" class="form-control" id="firstname" required>
     </div>
 
     <div class="mb-3">
         <label for="lastname" class="form-label">Last name</label>
-        <input type="text" class="form-control" id="lastname">
+        <input type="text" class="form-control" id="lastname" required>
     </div>
 
     <div class="mb-3">
         <label for="email" class="form-label">Email address</label>
-        <input type="email" class="form-control" id="email">
+        <input type="email" class="form-control" id="email" required>
     </div>
 
     <div class="mb-3">
         <label for="cv" class="form-label">Curriculum vitae</label>
-        <input type="file" class="form-control" id="cv">
+        <input type="file" class="form-control" id="cv" required>
     </div>
 
     <div class="mb-3">
         <label for="headshot" class="form-label">Headshot</label>
-        <input type="file" class="form-control" id="headshot">
+        <input type="file" class="form-control" id="headshot" required>
     </div>
 
     <div class="mb-3">
         <label for="fullphoto" class="form-label">Full-length photograph</label>
-        <input type="file" class="form-control" id="fullphoto">
+        <input type="file" class="form-control" id="fullphoto" required>
     </div>
 
     <div class="mb-3">
         <label for="motivation" class="form-label">Motivation letter</label>
-        <input type="file" class="form-control" id="motivation">
+        <input type="file" class="form-control" id="motivation" required>
     </div>
 
     <div class="mb-3">
         <label for="showreel" class="form-label">Showreel link (optional)</label>
-        <input type="text" class="form-control" id="showreel">
+        <input type="file" class="form-control" id="showreel">
     </div>
 
-    <button type="button" class="pulsante">Submit application</button>
+    <button type="submit" class="pulsante">Submit application</button>
 
-    <p>Demonstration form only. Applications are not submitted.</p>
 </form>
 </section>
 <section class="contenuto" id="contatti">

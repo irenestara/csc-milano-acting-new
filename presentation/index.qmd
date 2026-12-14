@@ -1,0 +1,171 @@
+---
+title: "CSC Milano Acting"
+author: "Irene Stara"
+date: "2026-12-14"
+date-format: "MMMM YYYY"
+format:
+  revealjs:
+    smaller: true
+    footer: "[github.com/irenestara](https://github.com/irenestara)&nbsp;&nbsp;&nbsp;"
+    theme: [moon]
+    preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
+    chalkboard:
+      boardmarker-width: 2
+mermaid:
+  theme: dark
+  fontSize: 12
+from: markdown+emoji
+execute:
+  echo: true
+---
+
+## Project idea 
+
+**A NEW WEBSITE FOR AN EXISTING INSTITUTION**
+
+A redesign dedicated to the annual acting lab programme of "Centro Sperimentale di Cinematografia" in Milan.
+
+**TARGET AUDIENCE**
+
+Aspiring actors who want to develop their skills and gain a deeper understanding of the acting profession.
+
+**COMMUNICATION OBJECTIVES**
+
+- A clear overview of the programme
+- Its practical approach to training
+- Accessible application information
+
+## From old to new
+
+**FROM AN INSTITUTIONAL COURSE PAGE TO A DEDICATED DIGITAL EXPERIENCE**
+
+| Original website | Redesigned website |
+|---|---|
+| Part of a larger institutional website | Dedicated Acting Lab website |
+| Text-oriented communication | Visual storytelling |
+| Written descriptions of acting methods | Interactive carousels |
+| Email-based applications | Application form prototype |
+| Written description of on-set training | Original on-set photos and videos |
+
+[Original website](https://www.fondazionecsc.it/corso/csc-milano-acting-laboratorio-annuale-di-recitazione-cinematografica-3/) — [Redesigned website](https://irenestara.github.io/csc-milano-acting-new/)
+
+## Website structure
+
+- Home
+- The course
+- Training
+- On Set
+- Faculty
+- Applications
+- Contacts
+
+## Visual identity 
+
+**COLOURS INSPIRED BY THE VISUAL ATMOSPHERE OF CSC'S LATEST FILM SHOOT**
+
+- Georgia serif typography
+- Dark petrol green: `#173238`
+- Muted teal: `#91B4B0`
+- Pale green: `#D7DFDB`
+- Audiovisual as a central visual element
+
+![](../immagini/copertina.jpg){height="180"} 
+![](../immagini/palette.png){height="180"}
+
+## Proposed content 
+
+- Clear information on the academic calendar, lab duration and daily schedule
+- Photos and videos that create an immersive visual experience, bringing visitors closer to the reality of the Acting Lab
+- An overview of acting techniques and key quotations to convey the depth and breadth of the training
+- Easy access to application guidelines and contact information
+
+
+## Technologies used 
+
+- **HTML:** Semantic structure and content
+- **CSS:** Visual identity and layout
+- **Flexbox and media queries:** Responsive design
+- **JavaScript:** Navigation, cookies and video playback
+- **Bootstrap 5:** Carousels and application form
+- **Git and GitHub Pages:** Commits and publication
+
+## Responsive design 
+
+**SMALL SCREENS (IPHONE)**
+
+- Content is arranged vertically
+- Images and videos adapt to the available width
+
+**LARGER SCREENS (COMPUTER)**
+
+- Flexbox creates side-by-side layouts
+- Content is distributed across multiple columns
+
+Responsive layout using media queries and Flexbox
+```css
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 750px) {
+    .due-colonne {
+        display: flex;
+    }
+}
+```
+
+## Technical challenges 
+
+- Adapting the mobile layout, especially after integrating videos
+- Managing video playback when switching between sections
+- Implementing and validating the application form using Bootstrap 5 
+- Managing cookies and recognising returning visitors on page load through Javascript
+
+## Social media strategy 
+
+**CONNECTING THE WEBSITE WITH EXISTING INSTITUTIONAL CHANNELS**
+
+![](../immagini/instagram.png){width="5%"} [CSC Milano Instagram](https://www.instagram.com/csc_milano/)
+
+![](../immagini/instagram.png){width="5%"} [Scuola Nazionale di Cinema Instagram](https://www.instagram.com/csc_centrosperimentale/)
+
+![](../immagini/facebook.png){width="5%"} [Scuola Nazionale di Cinema Facebook](https://www.facebook.com/csc.scuolanazionaledicinema)
+
+**PROPOSED STRATEGY**
+
+- BTS content and highlights on creative process
+- Promotion of student films and upcoming projects
+- Application deadlines and workshop announcements
+- Directing social media audiences to the website
+
+## Lessons learnt 
+
+- Organising content and style around communication objectives
+- Make HTML and CSS work in tandem
+- Building responsive layouts with Flexbox
+- Adapting Bootstrap examples to a specific project
+- Using JavaScript to interact with HTML elements
+- Managing and publishing a web project with GitHub
+
+## Future developments 
+
+- A bilingual Italian and English website
+- A student film archive to showcase talent to agencies
+- Students' video interviews about their experiences at the school
+- A newsletter for application and workshop updates
+- An interactive section where actors can organise meetings and collaborate on projects
+
+**ACADEMIC PROJECT — UNOFFICIAL WEBSITE REDESIGN**
+
+[Open the website](https://irenestara.github.io/csc-milano-acting-new/)
+
+[Course materials – Learn Web](https://github.com/ale66/learn-web)
+
+ 
+
+
+
+
