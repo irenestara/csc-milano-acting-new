@@ -202,3 +202,9 @@ a { color: #173238; }
     padding: 24px;
     margin-top: 24px;
 }
+
+@media (max-width: 749px) {
+    .due-colonne, .schede, .contatti-video {
+        display: block;
+    }
+}
