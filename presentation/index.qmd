@@ -5,7 +5,9 @@ date: "2026-12-14"
 date-format: "MMMM YYYY"
 format:
   revealjs:
-    smaller: true
+
+    css: style.css
+    center: true
     footer: "[github.com/irenestara](https://github.com/irenestara)&nbsp;&nbsp;&nbsp;"
     theme: [moon]
     preview-links: auto

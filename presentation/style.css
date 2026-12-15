@@ -1,0 +1,115 @@
+/* General layout */
+
+.reveal .slides {
+  text-align: center;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+/* Title slide */
+
+.reveal #title-slide h1 {
+  font-size: 100px;
+  text-align: center;
+}
+
+/* Headings */
+
+.reveal h2 {
+  font-size: 55px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.reveal h3 {
+  font-size: 38px;
+  text-align: center;
+}
+
+/* Subheadings */
+
+.reveal .slide p strong {
+  color: #93c5c0;
+  font-size: 30px;
+}
+
+/* Paragraphs */
+
+.reveal .slides p {
+  text-align: center;
+  width: 90%;
+  margin: 12px auto;
+}
+
+/* Lists */
+
+.reveal .slides ul,
+.reveal .slides ol {
+  display: block;
+  width: fit-content;
+  max-width: 85%;
+  text-align: left;
+  margin: 12px auto;
+  padding-left: 25px;
+}
+
+.reveal .slides ul li,
+.reveal .slides ol li {
+  margin: 5px 0;
+}
+
+/* Tables */
+
+.reveal table {
+  width: 90%;
+  font-size: 24px;
+  margin: 15px auto;
+  border-collapse: collapse;
+}
+
+.reveal table th,
+.reveal table td {
+  border-bottom: 2px solid #93a1a1;
+}
+
+.reveal table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Code blocks */
+
+.reveal pre {
+  width: 90%;
+  text-align: left;
+  font-size: 14px;
+  margin: 8px auto;
+}
+
+.reveal pre code {
+  line-height: 1.1;
+}
+
+/* Images */
+
+.reveal img {
+  vertical-align: middle;
+  margin: 8px 0;
+}
+
+/* Responsive design slide */
+
+.reveal #responsive-design {
+  font-size: 24px;
+}
+
+.reveal #responsive-design p {
+  margin: 5px auto;
+}
+
+.reveal #responsive-design ul {
+  margin: 5px auto 20px;
+}
+
+.reveal #responsive-design li {
+  margin: 3px 0;
+}
